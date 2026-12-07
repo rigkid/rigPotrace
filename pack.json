@@ -1,0 +1,19 @@
+{
+  "name": "rigPotrace",
+  "url": "https://github.com/rigkid/rigPotrace.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "GPL-2.0-or-later Rigkid Contributors",
+  "description": "Potrace bitmap-to-vector leaf over CWorkingRaster to CPaths. Registers PlotFinderType::Potrace on PlotPipelineRegistry. CODE ONLY.",
+  "dependencies": [
+    {
+      "name": "rigPlotComponent",
+      "url": "https://github.com/rigkid/rigPlotComponent.git",
+      "ref": "main"
+    }
+  ],
+  "include_paths": [
+    "src"
+  ]
+}
