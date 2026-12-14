@@ -13,7 +13,7 @@ int main(int argc, char* argv[]) {
 	}
 	auto app = std::make_unique<PotraceHeroApp>(smoke);
 	PotraceHeroApp* raw = app.get();
-	rigkit::RigKitEngine engine(std::move(app), {}, argc, argv);
+	rigkit::RigKitEngine engine(std::move(app), {}, argc, argv, smoke);
 	engine.run();
 	return (smoke && !raw->smokeOk()) ? 1 : 0;
 }

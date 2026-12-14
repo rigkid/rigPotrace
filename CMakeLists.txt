@@ -35,6 +35,7 @@ endif()
 target_include_directories(${PACK_NAME} PUBLIC
 	$<BUILD_INTERFACE:${CMAKE_CURRENT_LIST_DIR}/src>
 )
+target_compile_definitions(${PACK_NAME} PUBLIC RIGKIT_HAS_RIGPOTRACE=1)
 target_include_directories(${PACK_NAME} PRIVATE
 	${_POTRACE_DIR}
 )
